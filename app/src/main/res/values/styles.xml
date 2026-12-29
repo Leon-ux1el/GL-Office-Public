@@ -1,0 +1,74 @@
+<resources>
+    <style name="OfficeTheme" parent="@android:style/Theme.Material.NoActionBar">
+        <item name="android:windowBackground">#080B10</item>
+        <item name="android:colorBackground">#080B10</item>
+        <item name="android:colorAccent">#368FF5</item>
+        <item name="android:colorControlHighlight">#30368FF5</item>
+        <item name="android:alertDialogTheme">@style/OfficeDialog</item>
+        <item name="android:textColorPrimary">#E6EDF5</item>
+        <item name="android:textColorSecondary">#9AA9BC</item>
+        <item name="android:editTextStyle">@style/KaliEditText</item>
+        <item name="android:actionModeBackground">@drawable/kali_action_mode</item>
+        <item name="android:colorPrimary">#151B25</item>
+        <item name="android:colorPrimaryDark">#080B10</item>
+        <item name="android:windowLightStatusBar">false</item>
+        <item name="android:forceDarkAllowed">false</item>
+    </style>
+    <style name="OfficeDialog" parent="@android:style/Theme.Material.Dialog.Alert">
+        <item name="android:windowBackground">@drawable/office_dialog</item>
+        <item name="android:colorBackground">#151B25</item>
+        <item name="android:colorAccent">#368FF5</item>
+        <item name="android:textColorPrimary">#E6EDF5</item>
+        <item name="android:textColorSecondary">#9AA9BC</item>
+        <item name="android:colorControlHighlight">#30368FF5</item>
+        <item name="android:buttonBarButtonStyle">@style/OfficeDialogButton</item>
+        <item name="android:backgroundDimAmount">0.48</item>
+        <item name="android:editTextStyle">@style/KaliEditText</item>
+    </style>
+    <style name="OfficeDialogButton" parent="@android:style/Widget.Material.Button.Borderless">
+        <item name="android:textAllCaps">false</item>
+        <item name="android:textColor">#368FF5</item>
+    </style>
+    <style name="KaliEditText" parent="@android:style/Widget.Material.EditText">
+        <item name="android:textCursorDrawable">@drawable/kali_cursor</item>
+        <item name="android:textSelectHandle">@drawable/kali_handle</item>
+        <item name="android:textSelectHandleLeft">@drawable/kali_handle_left</item>
+        <item name="android:textSelectHandleRight">@drawable/kali_handle_right</item>
+        <item name="android:textColorHighlight">#66368FF5</item>
+    </style>
+
+    <style name="OfficeLightTheme" parent="@android:style/Theme.Material.Light.NoActionBar">
+        <item name="android:windowBackground">#EDF2F8</item>
+        <item name="android:colorBackground">#EDF2F8</item>
+        <item name="android:colorAccent">#1468CA</item>
+        <item name="android:colorPrimary">#FFFFFF</item>
+        <item name="android:colorPrimaryDark">#EDF2F8</item>
+        <item name="android:textColorPrimary">#182638</item>
+        <item name="android:textColorSecondary">#53657B</item>
+        <item name="android:windowLightStatusBar">true</item>
+        <item name="android:forceDarkAllowed">false</item>
+        <item name="android:windowLightNavigationBar">true</item>
+        <item name="android:alertDialogTheme">@style/OfficeLightDialog</item>
+        <item name="android:editTextStyle">@style/KaliLightEditText</item>
+    </style>
+    <style name="OfficeLightDialog" parent="@android:style/Theme.Material.Light.Dialog.Alert">
+        <item name="android:windowBackground">@drawable/office_dialog_light</item>
+        <item name="android:colorBackground">#FFFFFF</item>
+        <item name="android:colorAccent">#1468CA</item>
+        <item name="android:textColorPrimary">#182638</item>
+        <item name="android:textColorSecondary">#53657B</item>
+        <item name="android:editTextStyle">@style/KaliLightEditText</item>
+        <item name="android:buttonBarButtonStyle">@style/OfficeLightDialogButton</item>
+    </style>
+    <style name="OfficeLightDialogButton" parent="@android:style/Widget.Material.Button.Borderless">
+        <item name="android:textAllCaps">false</item>
+        <item name="android:textColor">#1468CA</item>
+    </style>
+    <style name="KaliLightEditText" parent="@android:style/Widget.Material.Light.EditText">
+        <item name="android:textCursorDrawable">@drawable/kali_cursor</item>
+        <item name="android:textSelectHandle">@drawable/kali_handle</item>
+        <item name="android:textSelectHandleLeft">@drawable/kali_handle_left</item>
+        <item name="android:textSelectHandleRight">@drawable/kali_handle_right</item>
+        <item name="android:textColorHighlight">#50368FF5</item>
+    </style>
+</resources>

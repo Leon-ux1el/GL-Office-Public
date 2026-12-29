@@ -1,0 +1,1 @@
+GLOffice Sans/Serif/Mono: glyph subsets of Liberation Fonts, converted to WOFF and renamed. Distributed under SIL OFL 1.1. CSS Arial, Times New Roman and Courier New aliases provide metric-compatible substitutes, not Microsoft font files.
